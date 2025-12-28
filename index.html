@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Health Tracker Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="login-container" id="loginPage">
+    <h1>Smart Health Tracker</h1>
+    <p>Your Personal Wellness Dashboard</p>
+
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dashboardPage">
+
+    <header>
+        <h2 id="welcomeText"></h2>
+        <div class="header-btns">
+            <button onclick="toggleTheme()">🌙</button>
+            <button onclick="logout()" class="logout">Logout</button>
+        </div>
+    </header>
+
+    <!-- BMI TRACKER -->
+    <div class="card">
+        <h3>BMI Tracker</h3>
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <p id="bmiResult"></p>
+    </div>
+
+    <!-- DAILY HEALTH INPUT -->
+    <div class="card">
+        <h3>Daily Health Input</h3>
+        <input type="number" id="steps" placeholder="Steps walked">
+        <input type="number" id="water" placeholder="Water intake (litres)">
+        <input type="number" id="sleep" placeholder="Sleep hours">
+        <select id="stress">
+            <option value="">Stress Level</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+        </select>
+        <button onclick="analyzeHealth()">Analyze My Health</button>
+    </div>
+
+    <!-- WELLNESS SCORE -->
+    <div class="card">
+        <h3>Daily Wellness Index</h3>
+        <div class="score-circle" id="scoreCircle">0</div>
+        <p id="healthStatus"></p>
+    </div>
+
+    <!-- SUGGESTIONS -->
+    <div class="card">
+        <h3>Smart Suggestions</h3>
+        <ul id="suggestions"></ul>
+    </div>
+
+    <!-- REMINDERS -->
+    <div class="card">
+        <h3>Health Reminders</h3>
+        <button onclick="showWaterReminder()">💧 Water Reminder</button>
+        <button onclick="showWalkReminder()">🚶 Walk Reminder</button>
+        <button onclick="showSleepReminder()">😴 Sleep Reminder</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

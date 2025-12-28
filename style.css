@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+}
+
+/* LOGIN */
+.login-container {
+    max-width: 380px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: none;
+    max-width: 420px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-btns button {
+    margin-left: 5px;
+}
+
+.card {
+    background: #f4f6f8;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 12px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #4a69bd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e3799;
+}
+
+.logout {
+    background: #c0392b;
+}
+
+/* SCORE */
+.score-circle {
+    width: 100px;
+    height: 100px;
+    margin: 10px auto;
+    border-radius: 50%;
+    background: #44bd32;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* DARK MODE */
+.dark {
+    background: #121212;
+}
+
+.dark .login-container,
+.dark .dashboard {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark .card {
+    background: #2a2a2a;
+}
